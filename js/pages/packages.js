@@ -1,4 +1,4 @@
-render(`${hero("Travel packages","Compare treks, tours and adventures, priced from your starting city.","abc")}
+render(`${hero("Nepal trips","Compare trek, tour and adventure outlines by destination, duration and difficulty.","abc")}
   <div class="filters wrap">
     <label>Search by name or place<input id="q" type="search"></label>
     <label>Trip type<select id="type"><option value="">All types</option>${[...new Set(PACKAGES.map(p=>p.type))].map(t=>`<option>${t}</option>`).join("")}</select></label>

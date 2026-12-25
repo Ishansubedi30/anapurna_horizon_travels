@@ -3,7 +3,7 @@ const packageCard = p => `
   <a class="card" href="package.html?id=${p.id}">
     ${photo(p.photo, p.name)}
     <span class="badge">${p.type}</span>
-    <div><h3>${p.name}</h3><p class="meta">${p.place}, ${days(p.days)}, ${p.level.toLowerCase()}</p><p class="price">From US$${priceFor(p, startCity())} <span class="meta">from ${CITIES[startCity()]}</span></p></div>
+    <div><h3>${p.name}</h3><p class="meta">${p.place}, ${days(p.days)}, ${p.level.toLowerCase()}</p><p class="price">From US$${priceFor(p, startCity())} <span class="meta">per person, from ${CITIES[startCity()]}</span></p></div>
   </a>`;
 const serviceCard = ([name, text]) => `<article class="card service"><div><h3>${name}</h3><p>${text}</p></div></article>`;
 const reviewCard = ([name, trip, text, stars]) => `

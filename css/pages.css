@@ -27,15 +27,26 @@ dd{font-weight:700}
 .panel{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:1.5rem}
 .sticky{position:sticky;top:92px;max-height:calc(100vh - 110px);overflow:auto}
 .sticky .btn{width:100%}
+.booking-panel{display:grid;gap:1rem;padding:1.75rem}
+.booking-city{display:block}
+.booking-price{padding:1rem 0;border-block:1px solid var(--line)}
+.booking-price .price{margin:0;padding:.25rem 0}
+.booking-price .meta{line-height:1.45}
+.booking-price .price-reference{margin-top:.7rem}
+.booking-panel .btn{margin:0}
 .big{font-size:1.8rem}
 .chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
 .chips li{background:#e6eefc;border-radius:999px;padding:.4rem 1rem;font-weight:500}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--gap);margin-top:2.5rem}
 .two .panel ul{padding-left:1.1rem}
 .two h2{font-size:1.2rem}
-.days{display:grid;gap:.6rem;border-left:3px solid var(--line);padding-left:1.25rem}
-.days details{position:relative}
-.days details::before{content:"";position:absolute;left:calc(-1.25rem - 9px);top:1.15rem;width:15px;height:15px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
+.days{display:grid;gap:.65rem;list-style:none;border-left:3px solid var(--line);padding-left:1.25rem}
+.route-step{position:relative;padding:.85rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.route-step::before{content:"";position:absolute;left:calc(-1.25rem - 9px);top:1.15rem;width:15px;height:15px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
+.route-step-heading{display:flex;align-items:flex-start;gap:1rem}
+.route-step-heading span{flex:0 0 4.5rem;color:var(--blue);font-size:.85rem;font-weight:600}
+.route-step-heading strong{font-weight:600}
+.route-step p{padding:.4rem 0 0 5.5rem;color:var(--muted)}
 table{width:100%;border-collapse:collapse;margin-block:1rem}
 caption,td{text-align:left;padding-block:.45rem}
 td{border-bottom:1px solid var(--line)}
@@ -45,6 +56,13 @@ form>*{margin-bottom:1rem}
 .list{padding-left:1.1rem}
 @media(max-width:960px){.split{grid-template-columns:1fr}.sticky{position:static;max-height:none}.filters{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.search,.filters{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.cta{padding:1.5rem}}
+@media(max-width:480px){.route-step-heading{flex-direction:column;gap:.15rem}.route-step p{padding-left:0}}
 .hero.small h1{max-width:none}
 .card .price .meta{display:block;font-size:.8rem}
 .split.even{align-items:stretch}
+.form-status{overflow-wrap:anywhere}
+.form-status a{display:inline-block;font-weight:700}
+.contact-map{margin-top:1.5rem;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#eaf1e9}
+.contact-map svg{display:block;width:100%;height:auto}
+.contact-map figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.25rem 1rem;margin:0;padding:.85rem 1rem;border-top:1px solid var(--line);background:var(--card)}
+.contact-map figcaption span{color:var(--muted);font-size:.9rem}

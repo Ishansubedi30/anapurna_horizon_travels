@@ -24,15 +24,14 @@ const REVIEWS = [
   ["Fatima A.","Muktinath Tour","Friendly driver and sensible timings.",4],
   ["Ravi N.","Marsyangdi Rafting","Safety talk was thorough and the rapids were lively.",5]
 ];
-const CONTACT = { phone:"+977-1-5550123", email:"info@example.com", address:"Lakeside, Pokhara, Nepal (sample)", hours:"Sunday to Friday, 9am to 6pm" };
+const CONTACT = { phone:"9812321261", email:"info@adventure.com", address:"Lakeside, Pokhara, Nepal" };
 const FAQS = [
-  ["Do I need a permit?","Most treks need permits. We arrange them; bring your passport."],
-  ["How fit should I be?","Easy trips suit most people. For hard treks, train for several weeks beforehand."],
-  ["What about altitude?","Itineraries include time to adjust. Tell your guide about any symptoms at once and get travel insurance."],
+  ["Do I need a permit?","Permit requirements depend on the route and can change. Ask us to confirm the permits and fees for your dates before booking; bring your passport for any application."],
+  ["How fit should I be?","Difficulty labels are a guide, not a medical assessment. Check the daily walking hours and elevation gain, and prepare with regular walking before a trek."],
+  ["What about altitude?","Some routes reach high altitude and carry a risk of altitude illness. Discuss your route with a qualified medical professional, allow time to acclimatise, and follow current local guidance."],
   ["When should I visit?","Spring and autumn usually suit trekking best."],
   ["What should I pack?","Layers, broken-in boots, rain cover, sun protection and personal medicines."],
-  ["Can the trip be private?","Yes. Ask for private dates in your enquiry."],
-  ["How do I book?","Send an enquiry. We confirm dates and price before you pay anything."]
+  ["Can the trip be private?","Tell us your preferred dates and group size in your enquiry. We will confirm whether a private departure is available."],
+  ["How do I book?","Send an enquiry with your dates and group size. Confirm the itinerary, inclusions, cancellation terms and final price in writing before paying."]
 ];
 const DESTINATIONS = [["abc","Annapurna"],["ebc","Everest"],["mustang","Mustang"],["chitwan","Chitwan"]];
-const DEPARTURES = ["13 March 2027","10 April 2027","9 October 2027"];
