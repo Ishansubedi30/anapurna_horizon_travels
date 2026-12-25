@@ -1,0 +1,1 @@
+render(`<section class="wrap"><h1>Our services</h1><p>Book one service or ask us to combine several.</p><br><div class="grid five">${SERVICES.map(serviceCard).join("")}</div><p><br>Need something else? <a href="contact.html">Tell us what you need</a>.</p></section>${cta()}`);
