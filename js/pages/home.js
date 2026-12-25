@@ -9,7 +9,7 @@ render(`
   </div></div></div>
   <div class="wrap trust">${[["Local guides","Based in Pokhara"],["Private or group","Choose your pace"],["Permits handled","Less paperwork for you"],["Enquire first","Pay after confirmation"]].map(([a,b])=>`<p><strong>${a}</strong><br>${b}</p>`).join("")}</div>
   <section class="wrap">${head("Popular trips","packages.html","All packages")}${grid(PACKAGES.slice(0,4), packageCard)}</section>
-  ${section("Destinations", `<div class="grid four">${DESTINATIONS.map(([k,place])=>`<a class="card" href="packages.html?q=${place}">${photo(k,place)}<div><h3>${place}</h3><p class="meta">${PACKAGES.filter(p=>p.place===place).length} trips</p></div></a>`).join("")}</div>`)}
+  ${section("Destinations", `<div class="grid four">${DESTINATIONS.map(([k,place])=>`<a class="card" href="packages.html?q=${place}">${photo(k,place)}<div><h3>${place}</h3><p class="meta">${(n => n === 1 ? "1 trip" : n + " trips")(PACKAGES.filter(p=>p.place===place).length)}</p></div></a>`).join("")}</div>`)}
   <section class="wrap">${head("What we arrange","services.html","All services")}${grid(SERVICES.slice(0,4), serviceCard)}</section>
   ${section("Sample reviews", grid(REVIEWS.slice(0,6), reviewCard))}
   ${section("Common questions", faqList())}

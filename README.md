@@ -3,4 +3,4 @@
 2. Open index.html. No build step.
 
 Photos load from images/photos/, then Wikimedia Commons, then an illustration.
-Content: js/data/  Shared parts: js/components/  Pages: js/pages/  Styles: css/
+Trips, start-city supplements: js/data/trips.js. Other content: js/data/. Colours: css/theme.css.
