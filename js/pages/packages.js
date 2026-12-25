@@ -1,12 +1,12 @@
-render(`<section class="wrap"><h1>Travel packages</h1>
-  <div class="filters">
+render(`${hero("Travel packages","Compare treks, tours and adventures, priced from your starting city.","abc")}
+  <div class="filters wrap">
     <label>Search by name or place<input id="q" type="search"></label>
     <label>Trip type<select id="type"><option value="">All types</option>${[...new Set(PACKAGES.map(p=>p.type))].map(t=>`<option>${t}</option>`).join("")}</select></label>
     <label>Difficulty<select id="level"><option value="">Any level</option><option>Easy</option><option>Moderate</option><option>Hard</option></select></label>
     <label>Starting city<select id="from">${cityOptions()}</select></label>
     <label>Sort by<select id="sort"><option value="">Recommended</option><option value="price">Lowest price</option><option value="days">Shortest first</option></select></label>
   </div>
-  <p id="count" role="status"></p><div class="grid" id="results"></div></section>`);
+  <section class="wrap" style="padding-top:0"><p id="count" role="status"></p><div class="grid" id="results"></div></section>`);
 const q = document.getElementById("q"), type = document.getElementById("type");
 const level = document.getElementById("level"), sort = document.getElementById("sort");
 type.value = new URLSearchParams(location.search).get("type") || "";

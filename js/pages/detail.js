@@ -7,17 +7,16 @@ const ADVICE = {
 };
 function show() {
   const city = startCity(), group = [["1 traveller",1.1],["2 to 5",1.05],["6 or more",1]];
-  render(`<section class="wrap">
-    <nav class="meta" aria-label="Breadcrumb"><a href="packages.html">Packages</a> / ${p.name}</nav>
-    ${photo(p.photo, p.name, "banner", 1920)}
-    <h1>${p.name}</h1><p>${p.about}</p>
-    <dl class="facts">${[["Duration",days(p.days)],["Difficulty",p.level],["Highest point",p.altitude],["Best season",p.season],["Operates from",CITIES[p.gateway]]].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
-    <div class="split"><div>
+  render(`<div class="hero">${photo(p.photo,"","bg",1920)}<div class="wrap">
+      <nav aria-label="Breadcrumb"><a href="packages.html">Packages</a> / ${p.type}</nav>
+      <h1>${p.name}</h1><p>${p.about}</p></div></div>
+    <dl class="facts wrap">${[["Duration",days(p.days)],["Difficulty",p.level],["Highest point",p.altitude],["Best season",p.season],["Operates from",CITIES[p.gateway]]].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+    <section class="wrap"><div class="split"><div>
       <h2>Overview</h2><p>${p.about} ${p.details}</p><p>${ADVICE[p.level]}</p>
-      <h2>Highlights</h2>${list(p.highlights)}
-      <h2>Itinerary</h2>${p.plan.map((t,i)=>`<details${i?"":" open"}><summary>${p.plan.length===p.days?"Day":"Stage"} ${i+1}</summary><p>${t}</p></details>`).join("")}
-      <h2>Included</h2>${list(["Guide or activity leader","Local transport and listed permits", ...(p.days>1?["Accommodation"]:[])])}
-      <h2>Not included</h2>${list(["International flights and visa","Insurance, tips and personal expenses"])}
+      <h2>Highlights</h2><ul class="chips">${p.highlights.map(h=>`<li>${h}</li>`).join("")}</ul>
+      <h2>Itinerary</h2><div class="days">${p.plan.map((t,i)=>`<details${i?"":" open"}><summary>${p.plan.length===p.days?"Day":"Stage"} ${i+1}</summary><p>${t}</p></details>`).join("")}</div>
+      <div class="two"><div class="panel"><h2>Included</h2>${list(["Guide or activity leader","Local transport and listed permits", ...(p.days>1?["Accommodation"]:[])])}</div>
+      <div class="panel"><h2>Not included</h2>${list(["International flights and visa","Insurance, tips and personal expenses"])}</div></div>
       <h2>Common questions</h2>${faqList()}
     </div>
     <aside class="panel sticky"><label>Starting city<select id="from">${cityOptions()}</select></label>

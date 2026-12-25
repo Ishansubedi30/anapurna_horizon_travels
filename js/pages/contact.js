@@ -1,4 +1,4 @@
-render(`<section class="wrap"><h1>Contact us</h1><p class="intro">Fields for name, email and message are required.</p><div class="split"><div>
+render(`${hero("Contact us","Name, email and message are required.","kathmandu")}<section class="wrap"><div class="split even"><div>
   <form id="form" class="panel" novalidate>
     <label>Name<input name="name" autocomplete="name" required><span class="error"></span></label>
     <label>Email<input name="email" type="email" autocomplete="email" required><span class="error"></span></label>
@@ -7,7 +7,7 @@ render(`<section class="wrap"><h1>Contact us</h1><p class="intro">Fields for nam
     <button class="btn">Send enquiry</button>
     <p id="status" role="status"></p>
   </form></div>
-  <aside class="panel"><h2>Office</h2><p>${CONTACT.address}</p><p>${CONTACT.phone}</p><p>${CONTACT.email}</p><p>${CONTACT.hours}</p></aside></div></section>`);
+  <aside class="panel"><h2>Office</h2><p>${CONTACT.address}</p><p>${CONTACT.phone}</p><p>${CONTACT.email}</p><p>${CONTACT.hours}</p></aside></div></section><section class="wrap"><h2>Common questions</h2>${faqList()}</section>`);
 const form = document.getElementById("form");
 form.elements.trip.value = new URLSearchParams(location.search).get("trip") || "";
 if (form.elements.trip.selectedIndex < 0) form.elements.trip.value = "";
